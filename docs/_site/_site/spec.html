@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Specification-Driven Development (SDD) | Specification-Driven Development (SDD) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Specification-Driven Development (SDD) | Specification-Driven Development (SDD) ">
+      
+      
+      <link rel="icon" href="favicon.ico">
+      <link rel="stylesheet" href="public/docfx.min.css">
+      <link rel="stylesheet" href="public/main.css">
+      <meta name="docfx:navrel" content="toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="index.html">
+            <img id="logo" class="svg" src="logo.svg" alt="SDD Documentation">
+            SDD Documentation
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="specification-driven-development-sdd" sourcefile="spec.md" sourcestartlinenumber="1">Specification-Driven Development (SDD)</h1>
+
+<h2 id="the-power-inversion" sourcefile="spec.md" sourcestartlinenumber="3">The Power Inversion</h2>
+<p sourcefile="spec.md" sourcestartlinenumber="5">For decades, code has been king. Specifications served code—they were the scaffolding we built and then discarded once the &quot;real work&quot; of coding began. We wrote PRDs to guide development, created design docs to inform implementation, drew diagrams to visualize architecture. But these were always subordinate to the code itself. Code was truth. Everything else was, at best, good intentions. Code was the source of truth, and as it moved forward, specs rarely kept pace. As the asset (code) and the implementation are one, it's not easy to have a parallel implementation without trying to build from the code.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="7">Spec-Driven Development (SDD) inverts this power structure. Specifications don't serve code—code serves specifications. The Product Requirements Document (PRD) isn't a guide for implementation; it's the source that generates implementation. Technical plans aren't documents that inform coding; they're precise definitions that produce code. This isn't an incremental improvement to how we build software. It's a fundamental rethinking of what drives development.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="9">The gap between specification and implementation has plagued software development since its inception. We've tried to bridge it with better documentation, more detailed requirements, stricter processes. These approaches fail because they accept the gap as inevitable. They try to narrow it but never eliminate it. SDD eliminates the gap by making specifications and their concrete implementation plans born from the specification executable. When specifications and implementation plans generate code, there is no gap—only transformation.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="11">This transformation is now possible because AI can understand and implement complex specifications, and create detailed implementation plans. But raw AI generation without structure produces chaos. SDD provides that structure through specifications and subsequent implementation plans that are precise, complete, and unambiguous enough to generate working systems. The specification becomes the primary artifact. Code becomes its expression (as an implementation from the implementation plan) in a particular language and framework.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="13">In this new world, maintaining software means evolving specifications. The intent of the development team is expressed in natural language (&quot;<strong sourcefile="spec.md" sourcestartlinenumber="13">intent-driven development</strong>&quot;), design assets, core principles and other guidelines. The <strong sourcefile="spec.md" sourcestartlinenumber="13">lingua franca</strong> of development moves to a higher level, and code is the last-mile approach.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="15">Debugging means fixing specifications and their implementation plans that generate incorrect code. Refactoring means restructuring for clarity. The entire development workflow reorganizes around specifications as the central source of truth, with implementation plans and code as the continuously regenerated output. Updating apps with new features or creating a new parallel implementation because we are creative beings, means revisiting the specification and creating new implementation plans. This process is therefore a 0 -&gt; 1, (1', ..), 2, 3, N.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="17">The development team focuses in on their creativity, experimentation, their critical thinking.</p>
+<h2 id="the-sdd-workflow-in-practice" sourcefile="spec.md" sourcestartlinenumber="19">The SDD Workflow in Practice</h2>
+<p sourcefile="spec.md" sourcestartlinenumber="21">The workflow begins with an idea—often vague and incomplete. Through iterative dialogue with AI, this idea becomes a comprehensive PRD. The AI asks clarifying questions, identifies edge cases, and helps define precise acceptance criteria. What might take days of meetings and documentation in traditional development happens in hours of focused specification work. This transforms the traditional SDLC—requirements and design become continuous activities rather than discrete phases. This is supportive of a <strong sourcefile="spec.md" sourcestartlinenumber="21">team process</strong>, where team-reviewed specifications are expressed and versioned, created in branches, and merged.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="23">When a product manager updates acceptance criteria, implementation plans automatically flag affected technical decisions. When an architect discovers a better pattern, the PRD updates to reflect new possibilities.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="25">Throughout this specification process, research agents gather critical context. They investigate library compatibility, performance benchmarks, and security implications. Organizational constraints are discovered and applied automatically—your company's database standards, authentication requirements, and deployment policies seamlessly integrate into every specification.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="27">From the PRD, AI generates implementation plans that map requirements to technical decisions. Every technology choice has documented rationale. Every architectural decision traces back to specific requirements. Throughout this process, consistency validation continuously improves quality. AI analyzes specifications for ambiguity, contradictions, and gaps—not as a one-time gate, but as an ongoing refinement.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="29">Code generation begins as soon as specifications and their implementation plans are stable enough, but they do not have to be &quot;complete.&quot; Early generations might be exploratory—testing whether the specification makes sense in practice. Domain concepts become data models. User stories become API endpoints. Acceptance scenarios become tests. This merges development and testing through specification—test scenarios aren't written after code, they're part of the specification that generates both implementation and tests.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="31">The feedback loop extends beyond initial development. Production metrics and incidents don't just trigger hotfixes—they update specifications for the next regeneration. Performance bottlenecks become new non-functional requirements. Security vulnerabilities become constraints that affect all future generations. This iterative dance between specification, implementation, and operational reality is where true understanding emerges and where the traditional SDLC transforms into a continuous evolution.</p>
+<h2 id="why-sdd-matters-now" sourcefile="spec.md" sourcestartlinenumber="33">Why SDD Matters Now</h2>
+<p sourcefile="spec.md" sourcestartlinenumber="35">Three trends make SDD not just possible but necessary:</p>
+<p sourcefile="spec.md" sourcestartlinenumber="37">First, AI capabilities have reached a threshold where natural language specifications can reliably generate working code. This isn't about replacing developers—it's about amplifying their effectiveness by automating the mechanical translation from specification to implementation. It can amplify exploration and creativity, support &quot;start-over&quot; easily, and support addition, subtraction, and critical thinking.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="39">Second, software complexity continues to grow exponentially. Modern systems integrate dozens of services, frameworks, and dependencies. Keeping all these pieces aligned with original intent through manual processes becomes increasingly difficult. SDD provides systematic alignment through specification-driven generation. Frameworks may evolve to provide AI-first support, not human-first support, or architect around reusable components.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="41">Third, the pace of change accelerates. Requirements change far more rapidly today than ever before. Pivoting is no longer exceptional—it's expected. Modern product development demands rapid iteration based on user feedback, market conditions, and competitive pressures. Traditional development treats these changes as disruptions. Each pivot requires manually propagating changes through documentation, design, and code. The result is either slow, careful updates that limit velocity, or fast, reckless changes that accumulate technical debt.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="43">SDD can support what-if/simulation experiments: &quot;If we need to re-implement or change the application to promote a business need to sell more T-shirts, how would we implement and experiment for that?&quot;</p>
+<p sourcefile="spec.md" sourcestartlinenumber="45">SDD transforms requirement changes from obstacles into normal workflow. When specifications drive implementation, pivots become systematic regenerations rather than manual rewrites. Change a core requirement in the PRD, and affected implementation plans update automatically. Modify a user story, and corresponding API endpoints regenerate. This isn't just about initial development—it's about maintaining engineering velocity through inevitable changes.</p>
+<h2 id="core-principles" sourcefile="spec.md" sourcestartlinenumber="47">Core Principles</h2>
+<p sourcefile="spec.md" sourcestartlinenumber="49"><strong sourcefile="spec.md" sourcestartlinenumber="49">Specifications as the Lingua Franca</strong>: The specification becomes the primary artifact. Code becomes its expression in a particular language and framework. Maintaining software means evolving specifications.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="51"><strong sourcefile="spec.md" sourcestartlinenumber="51">Executable Specifications</strong>: Specifications must be precise, complete, and unambiguous enough to generate working systems. This eliminates the gap between intent and implementation.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="53"><strong sourcefile="spec.md" sourcestartlinenumber="53">Continuous Refinement</strong>: Consistency validation happens continuously, not as a one-time gate. AI analyzes specifications for ambiguity, contradictions, and gaps as an ongoing process.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="55"><strong sourcefile="spec.md" sourcestartlinenumber="55">Research-Driven Context</strong>: Research agents gather critical context throughout the specification process, investigating technical options, performance implications, and organizational constraints.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="57"><strong sourcefile="spec.md" sourcestartlinenumber="57">Bidirectional Feedback</strong>: Production reality informs specification evolution. Metrics, incidents, and operational learnings become inputs for specification refinement.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="59"><strong sourcefile="spec.md" sourcestartlinenumber="59">Branching for Exploration</strong>: Generate multiple implementation approaches from the same specification to explore different optimization targets—performance, maintainability, user experience, cost.</p>
+<h2 id="implementation-approaches" sourcefile="spec.md" sourcestartlinenumber="61">Implementation Approaches</h2>
+<p sourcefile="spec.md" sourcestartlinenumber="63">Today, practicing SDD requires assembling existing tools and maintaining discipline throughout the process. The methodology can be practiced with:</p>
+<ul sourcefile="spec.md" sourcestartlinenumber="65">
+<li sourcefile="spec.md" sourcestartlinenumber="65">AI assistants for iterative specification development</li>
+<li sourcefile="spec.md" sourcestartlinenumber="66">Research agents for gathering technical context</li>
+<li sourcefile="spec.md" sourcestartlinenumber="67">Code generation tools for translating specifications to implementation</li>
+<li sourcefile="spec.md" sourcestartlinenumber="68">Version control systems adapted for specification-first workflows</li>
+<li sourcefile="spec.md" sourcestartlinenumber="69">Consistency checking through AI analysis of specification documents</li>
+</ul>
+<p sourcefile="spec.md" sourcestartlinenumber="71">The key is treating specifications as the source of truth, with code as the generated output that serves the specification rather than the other way around.</p>
+<h2 id="streamlining-sdd-with-commands" sourcefile="spec.md" sourcestartlinenumber="73">Streamlining SDD with Commands</h2>
+<p sourcefile="spec.md" sourcestartlinenumber="75">The SDD methodology is significantly enhanced through three powerful commands that automate the specification → planning → tasking workflow:</p>
+<h3 id="the-speckitspecify-command" sourcefile="spec.md" sourcestartlinenumber="77">The <code sourcefile="spec.md" sourcestartlinenumber="77">/speckit.specify</code> Command</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="79">This command transforms a simple feature description (the user-prompt) into a complete, structured specification with automatic repository management:</p>
+<ol sourcefile="spec.md" sourcestartlinenumber="81">
+<li sourcefile="spec.md" sourcestartlinenumber="81"><strong sourcefile="spec.md" sourcestartlinenumber="81">Automatic Feature Numbering</strong>: Scans existing specs to determine the next feature number (e.g., 001, 002, 003)</li>
+<li sourcefile="spec.md" sourcestartlinenumber="82"><strong sourcefile="spec.md" sourcestartlinenumber="82">Branch Creation</strong>: Generates a semantic branch name from your description and creates it automatically</li>
+<li sourcefile="spec.md" sourcestartlinenumber="83"><strong sourcefile="spec.md" sourcestartlinenumber="83">Template-Based Generation</strong>: Copies and customizes the feature specification template with your requirements</li>
+<li sourcefile="spec.md" sourcestartlinenumber="84"><strong sourcefile="spec.md" sourcestartlinenumber="84">Directory Structure</strong>: Creates the proper <code sourcefile="spec.md" sourcestartlinenumber="84">specs/[branch-name]/</code> structure for all related documents</li>
+</ol>
+<h3 id="the-speckitplan-command" sourcefile="spec.md" sourcestartlinenumber="86">The <code sourcefile="spec.md" sourcestartlinenumber="86">/speckit.plan</code> Command</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="88">Once a feature specification exists, this command creates a comprehensive implementation plan:</p>
+<ol sourcefile="spec.md" sourcestartlinenumber="90">
+<li sourcefile="spec.md" sourcestartlinenumber="90"><strong sourcefile="spec.md" sourcestartlinenumber="90">Specification Analysis</strong>: Reads and understands the feature requirements, user stories, and acceptance criteria</li>
+<li sourcefile="spec.md" sourcestartlinenumber="91"><strong sourcefile="spec.md" sourcestartlinenumber="91">Constitutional Compliance</strong>: Ensures alignment with project constitution and architectural principles</li>
+<li sourcefile="spec.md" sourcestartlinenumber="92"><strong sourcefile="spec.md" sourcestartlinenumber="92">Technical Translation</strong>: Converts business requirements into technical architecture and implementation details</li>
+<li sourcefile="spec.md" sourcestartlinenumber="93"><strong sourcefile="spec.md" sourcestartlinenumber="93">Detailed Documentation</strong>: Generates supporting documents for data models, API contracts, and test scenarios</li>
+<li sourcefile="spec.md" sourcestartlinenumber="94"><strong sourcefile="spec.md" sourcestartlinenumber="94">Quickstart Validation</strong>: Produces a quickstart guide capturing key validation scenarios</li>
+</ol>
+<h3 id="the-speckittasks-command" sourcefile="spec.md" sourcestartlinenumber="96">The <code sourcefile="spec.md" sourcestartlinenumber="96">/speckit.tasks</code> Command</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="98">After a plan is created, this command analyzes the plan and related design documents to generate an executable task list:</p>
+<ol sourcefile="spec.md" sourcestartlinenumber="100">
+<li sourcefile="spec.md" sourcestartlinenumber="100"><strong sourcefile="spec.md" sourcestartlinenumber="100">Inputs</strong>: Reads <code sourcefile="spec.md" sourcestartlinenumber="100">plan.md</code> (required) and, if present, <code sourcefile="spec.md" sourcestartlinenumber="100">data-model.md</code>, <code sourcefile="spec.md" sourcestartlinenumber="100">contracts/</code>, and <code sourcefile="spec.md" sourcestartlinenumber="100">research.md</code></li>
+<li sourcefile="spec.md" sourcestartlinenumber="101"><strong sourcefile="spec.md" sourcestartlinenumber="101">Task Derivation</strong>: Converts contracts, entities, and scenarios into specific tasks</li>
+<li sourcefile="spec.md" sourcestartlinenumber="102"><strong sourcefile="spec.md" sourcestartlinenumber="102">Parallelization</strong>: Marks independent tasks <code sourcefile="spec.md" sourcestartlinenumber="102">[P]</code> and outlines safe parallel groups</li>
+<li sourcefile="spec.md" sourcestartlinenumber="103"><strong sourcefile="spec.md" sourcestartlinenumber="103">Output</strong>: Writes <code sourcefile="spec.md" sourcestartlinenumber="103">tasks.md</code> in the feature directory, ready for execution by a Task agent</li>
+</ol>
+<h3 id="example-building-a-chat-feature" sourcefile="spec.md" sourcestartlinenumber="105">Example: Building a Chat Feature</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="107">Here's how these commands transform the traditional development workflow:</p>
+<p sourcefile="spec.md" sourcestartlinenumber="109"><strong sourcefile="spec.md" sourcestartlinenumber="109">Traditional Approach:</strong></p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="111">1. Write a PRD in a document (2-3 hours)
+2. Create design documents (2-3 hours)
+3. Set up project structure manually (30 minutes)
+4. Write technical specifications (3-4 hours)
+5. Create test plans (2 hours)
+Total: ~12 hours of documentation work
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="120"><strong sourcefile="spec.md" sourcestartlinenumber="120">SDD with Commands Approach:</strong></p>
+<pre><code class="lang-bash" sourcefile="spec.md" sourcestartlinenumber="122"># Step 1: Create the feature specification (5 minutes)
+/speckit.specify Real-time chat system with message history and user presence
+
+# This automatically:
+# - Creates branch &quot;003-chat-system&quot;
+# - Generates specs/003-chat-system/spec.md
+# - Populates it with structured requirements
+
+# Step 2: Generate implementation plan (5 minutes)
+/speckit.plan WebSocket for real-time messaging, PostgreSQL for history, Redis for presence
+
+# Step 3: Generate executable tasks (5 minutes)
+/speckit.tasks
+
+# This automatically creates:
+# - specs/003-chat-system/plan.md
+# - specs/003-chat-system/research.md (WebSocket library comparisons)
+# - specs/003-chat-system/data-model.md (Message and User schemas)
+# - specs/003-chat-system/contracts/ (WebSocket events, REST endpoints)
+# - specs/003-chat-system/quickstart.md (Key validation scenarios)
+# - specs/003-chat-system/tasks.md (Task list derived from the plan)
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="146">In 15 minutes, you have:</p>
+<ul sourcefile="spec.md" sourcestartlinenumber="148">
+<li sourcefile="spec.md" sourcestartlinenumber="148">A complete feature specification with user stories and acceptance criteria</li>
+<li sourcefile="spec.md" sourcestartlinenumber="149">A detailed implementation plan with technology choices and rationale</li>
+<li sourcefile="spec.md" sourcestartlinenumber="150">API contracts and data models ready for code generation</li>
+<li sourcefile="spec.md" sourcestartlinenumber="151">Comprehensive test scenarios for both automated and manual testing</li>
+<li sourcefile="spec.md" sourcestartlinenumber="152">All documents properly versioned in a feature branch</li>
+</ul>
+<h3 id="the-power-of-structured-automation" sourcefile="spec.md" sourcestartlinenumber="154">The Power of Structured Automation</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="156">These commands don't just save time—they enforce consistency and completeness:</p>
+<ol sourcefile="spec.md" sourcestartlinenumber="158">
+<li sourcefile="spec.md" sourcestartlinenumber="158"><strong sourcefile="spec.md" sourcestartlinenumber="158">No Forgotten Details</strong>: Templates ensure every aspect is considered, from non-functional requirements to error handling</li>
+<li sourcefile="spec.md" sourcestartlinenumber="159"><strong sourcefile="spec.md" sourcestartlinenumber="159">Traceable Decisions</strong>: Every technical choice links back to specific requirements</li>
+<li sourcefile="spec.md" sourcestartlinenumber="160"><strong sourcefile="spec.md" sourcestartlinenumber="160">Living Documentation</strong>: Specifications stay in sync with code because they generate it</li>
+<li sourcefile="spec.md" sourcestartlinenumber="161"><strong sourcefile="spec.md" sourcestartlinenumber="161">Rapid Iteration</strong>: Change requirements and regenerate plans in minutes, not days</li>
+</ol>
+<p sourcefile="spec.md" sourcestartlinenumber="163">The commands embody SDD principles by treating specifications as executable artifacts rather than static documents. They transform the specification process from a necessary evil into the driving force of development.</p>
+<h3 id="template-driven-quality-how-structure-constrains-llms-for-better-outcomes" sourcefile="spec.md" sourcestartlinenumber="165">Template-Driven Quality: How Structure Constrains LLMs for Better Outcomes</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="167">The true power of these commands lies not just in automation, but in how the templates guide LLM behavior toward higher-quality specifications. The templates act as sophisticated prompts that constrain the LLM's output in productive ways:</p>
+<h4 id="1-preventing-premature-implementation-details" sourcefile="spec.md" sourcestartlinenumber="169">1. <strong sourcefile="spec.md" sourcestartlinenumber="169">Preventing Premature Implementation Details</strong></h4>
+<p sourcefile="spec.md" sourcestartlinenumber="171">The feature specification template explicitly instructs:</p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="173">- ✅ Focus on WHAT users need and WHY
+- ❌ Avoid HOW to implement (no tech stack, APIs, code structure)
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="178">This constraint forces the LLM to maintain proper abstraction levels. When an LLM might naturally jump to &quot;implement using React with Redux,&quot; the template keeps it focused on &quot;users need real-time updates of their data.&quot; This separation ensures specifications remain stable even as implementation technologies change.</p>
+<h4 id="2-forcing-explicit-uncertainty-markers" sourcefile="spec.md" sourcestartlinenumber="180">2. <strong sourcefile="spec.md" sourcestartlinenumber="180">Forcing Explicit Uncertainty Markers</strong></h4>
+<p sourcefile="spec.md" sourcestartlinenumber="182">Both templates mandate the use of <code sourcefile="spec.md" sourcestartlinenumber="182">[NEEDS CLARIFICATION]</code> markers:</p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="184">When creating this spec from a user prompt:
+1. **Mark all ambiguities**: Use [NEEDS CLARIFICATION: specific question]
+2. **Don't guess**: If the prompt doesn't specify something, mark it
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="190">This prevents the common LLM behavior of making plausible but potentially incorrect assumptions. Instead of guessing that a &quot;login system&quot; uses email/password authentication, the LLM must mark it as <code sourcefile="spec.md" sourcestartlinenumber="190">[NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]</code>.</p>
+<h4 id="3-structured-thinking-through-checklists" sourcefile="spec.md" sourcestartlinenumber="192">3. <strong sourcefile="spec.md" sourcestartlinenumber="192">Structured Thinking Through Checklists</strong></h4>
+<p sourcefile="spec.md" sourcestartlinenumber="194">The templates include comprehensive checklists that act as &quot;unit tests&quot; for the specification:</p>
+<pre><code class="lang-markdown" sourcefile="spec.md" sourcestartlinenumber="196">### Requirement Completeness
+- [ ] No [NEEDS CLARIFICATION] markers remain
+- [ ] Requirements are testable and unambiguous
+- [ ] Success criteria are measurable
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="203">These checklists force the LLM to self-review its output systematically, catching gaps that might otherwise slip through. It's like giving the LLM a quality assurance framework.</p>
+<h4 id="4-constitutional-compliance-through-gates" sourcefile="spec.md" sourcestartlinenumber="205">4. <strong sourcefile="spec.md" sourcestartlinenumber="205">Constitutional Compliance Through Gates</strong></h4>
+<p sourcefile="spec.md" sourcestartlinenumber="207">The implementation plan template enforces architectural principles through phase gates:</p>
+<pre><code class="lang-markdown" sourcefile="spec.md" sourcestartlinenumber="209">### Phase -1: Pre-Implementation Gates
+#### Simplicity Gate (Article VII)
+- [ ] Using ≤3 projects?
+- [ ] No future-proofing?
+#### Anti-Abstraction Gate (Article VIII)
+- [ ] Using framework directly?
+- [ ] Single model representation?
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="219">These gates prevent over-engineering by making the LLM explicitly justify any complexity. If a gate fails, the LLM must document why in the &quot;Complexity Tracking&quot; section, creating accountability for architectural decisions.</p>
+<h4 id="5-hierarchical-detail-management" sourcefile="spec.md" sourcestartlinenumber="221">5. <strong sourcefile="spec.md" sourcestartlinenumber="221">Hierarchical Detail Management</strong></h4>
+<p sourcefile="spec.md" sourcestartlinenumber="223">The templates enforce proper information architecture:</p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="225">**IMPORTANT**: This implementation plan should remain high-level and readable.
+Any code samples, detailed algorithms, or extensive technical specifications
+must be placed in the appropriate `implementation-details/` file
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="231">This prevents the common problem of specifications becoming unreadable code dumps. The LLM learns to maintain appropriate detail levels, extracting complexity to separate files while keeping the main document navigable.</p>
+<h4 id="6-test-first-thinking" sourcefile="spec.md" sourcestartlinenumber="233">6. <strong sourcefile="spec.md" sourcestartlinenumber="233">Test-First Thinking</strong></h4>
+<p sourcefile="spec.md" sourcestartlinenumber="235">The implementation template enforces test-first development:</p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="237">### File Creation Order
+1. Create `contracts/` with API specifications
+2. Create test files in order: contract → integration → e2e → unit
+3. Create source files to make tests pass
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="244">This ordering constraint ensures the LLM thinks about testability and contracts before implementation, leading to more robust and verifiable specifications.</p>
+<h4 id="7-preventing-speculative-features" sourcefile="spec.md" sourcestartlinenumber="246">7. <strong sourcefile="spec.md" sourcestartlinenumber="246">Preventing Speculative Features</strong></h4>
+<p sourcefile="spec.md" sourcestartlinenumber="248">Templates explicitly discourage speculation:</p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="250">- [ ] No speculative or &quot;might need&quot; features
+- [ ] All phases have clear prerequisites and deliverables
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="255">This stops the LLM from adding &quot;nice to have&quot; features that complicate implementation. Every feature must trace back to a concrete user story with clear acceptance criteria.</p>
+<h3 id="the-compound-effect" sourcefile="spec.md" sourcestartlinenumber="257">The Compound Effect</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="259">These constraints work together to produce specifications that are:</p>
+<ul sourcefile="spec.md" sourcestartlinenumber="261">
+<li sourcefile="spec.md" sourcestartlinenumber="261"><strong sourcefile="spec.md" sourcestartlinenumber="261">Complete</strong>: Checklists ensure nothing is forgotten</li>
+<li sourcefile="spec.md" sourcestartlinenumber="262"><strong sourcefile="spec.md" sourcestartlinenumber="262">Unambiguous</strong>: Forced clarification markers highlight uncertainties</li>
+<li sourcefile="spec.md" sourcestartlinenumber="263"><strong sourcefile="spec.md" sourcestartlinenumber="263">Testable</strong>: Test-first thinking baked into the process</li>
+<li sourcefile="spec.md" sourcestartlinenumber="264"><strong sourcefile="spec.md" sourcestartlinenumber="264">Maintainable</strong>: Proper abstraction levels and information hierarchy</li>
+<li sourcefile="spec.md" sourcestartlinenumber="265"><strong sourcefile="spec.md" sourcestartlinenumber="265">Implementable</strong>: Clear phases with concrete deliverables</li>
+</ul>
+<p sourcefile="spec.md" sourcestartlinenumber="267">The templates transform the LLM from a creative writer into a disciplined specification engineer, channeling its capabilities toward producing consistently high-quality, executable specifications that truly drive development.</p>
+<h2 id="the-constitutional-foundation-enforcing-architectural-discipline" sourcefile="spec.md" sourcestartlinenumber="269">The Constitutional Foundation: Enforcing Architectural Discipline</h2>
+<p sourcefile="spec.md" sourcestartlinenumber="271">At the heart of SDD lies a constitution—a set of immutable principles that govern how specifications become code. The constitution (<code sourcefile="spec.md" sourcestartlinenumber="271">memory/constitution.md</code>) acts as the architectural DNA of the system, ensuring that every generated implementation maintains consistency, simplicity, and quality.</p>
+<h3 id="the-nine-articles-of-development" sourcefile="spec.md" sourcestartlinenumber="273">The Nine Articles of Development</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="275">The constitution defines nine articles that shape every aspect of the development process:</p>
+<h4 id="article-i-library-first-principle" sourcefile="spec.md" sourcestartlinenumber="277">Article I: Library-First Principle</h4>
+<p sourcefile="spec.md" sourcestartlinenumber="279">Every feature must begin as a standalone library—no exceptions. This forces modular design from the start:</p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="281">Every feature in Specify MUST begin its existence as a standalone library.
+No feature shall be implemented directly within application code without
+first being abstracted into a reusable library component.
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="287">This principle ensures that specifications generate modular, reusable code rather than monolithic applications. When the LLM generates an implementation plan, it must structure features as libraries with clear boundaries and minimal dependencies.</p>
+<h4 id="article-ii-cli-interface-mandate" sourcefile="spec.md" sourcestartlinenumber="289">Article II: CLI Interface Mandate</h4>
+<p sourcefile="spec.md" sourcestartlinenumber="291">Every library must expose its functionality through a command-line interface:</p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="293">All CLI interfaces MUST:
+- Accept text as input (via stdin, arguments, or files)
+- Produce text as output (via stdout)
+- Support JSON format for structured data exchange
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="300">This enforces observability and testability. The LLM cannot hide functionality inside opaque classes—everything must be accessible and verifiable through text-based interfaces.</p>
+<h4 id="article-iii-test-first-imperative" sourcefile="spec.md" sourcestartlinenumber="302">Article III: Test-First Imperative</h4>
+<p sourcefile="spec.md" sourcestartlinenumber="304">The most transformative article—no code before tests:</p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="306">This is NON-NEGOTIABLE: All implementation MUST follow strict Test-Driven Development.
+No implementation code shall be written before:
+1. Unit tests are written
+2. Tests are validated and approved by the user
+3. Tests are confirmed to FAIL (Red phase)
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="314">This completely inverts traditional AI code generation. Instead of generating code and hoping it works, the LLM must first generate comprehensive tests that define behavior, get them approved, and only then generate implementation.</p>
+<h4 id="articles-vii--viii-simplicity-and-anti-abstraction" sourcefile="spec.md" sourcestartlinenumber="316">Articles VII &amp; VIII: Simplicity and Anti-Abstraction</h4>
+<p sourcefile="spec.md" sourcestartlinenumber="318">These paired articles combat over-engineering:</p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="320">Section 7.3: Minimal Project Structure
+- Maximum 3 projects for initial implementation
+- Additional projects require documented justification
+
+Section 8.1: Framework Trust
+- Use framework features directly rather than wrapping them
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="329">When an LLM might naturally create elaborate abstractions, these articles force it to justify every layer of complexity. The implementation plan template's &quot;Phase -1 Gates&quot; directly enforce these principles.</p>
+<h4 id="article-ix-integration-first-testing" sourcefile="spec.md" sourcestartlinenumber="331">Article IX: Integration-First Testing</h4>
+<p sourcefile="spec.md" sourcestartlinenumber="333">Prioritizes real-world testing over isolated unit tests:</p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="335">Tests MUST use realistic environments:
+- Prefer real databases over mocks
+- Use actual service instances over stubs
+- Contract tests mandatory before implementation
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="342">This ensures generated code works in practice, not just in theory.</p>
+<h3 id="constitutional-enforcement-through-templates" sourcefile="spec.md" sourcestartlinenumber="344">Constitutional Enforcement Through Templates</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="346">The implementation plan template operationalizes these articles through concrete checkpoints:</p>
+<pre><code class="lang-markdown" sourcefile="spec.md" sourcestartlinenumber="348">### Phase -1: Pre-Implementation Gates
+#### Simplicity Gate (Article VII)
+- [ ] Using ≤3 projects?
+- [ ] No future-proofing?
+
+#### Anti-Abstraction Gate (Article VIII)
+- [ ] Using framework directly?
+- [ ] Single model representation?
+
+#### Integration-First Gate (Article IX)
+- [ ] Contracts defined?
+- [ ] Contract tests written?
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="363">These gates act as compile-time checks for architectural principles. The LLM cannot proceed without either passing the gates or documenting justified exceptions in the &quot;Complexity Tracking&quot; section.</p>
+<h3 id="the-power-of-immutable-principles" sourcefile="spec.md" sourcestartlinenumber="365">The Power of Immutable Principles</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="367">The constitution's power lies in its immutability. While implementation details can evolve, the core principles remain constant. This provides:</p>
+<ol sourcefile="spec.md" sourcestartlinenumber="369">
+<li sourcefile="spec.md" sourcestartlinenumber="369"><strong sourcefile="spec.md" sourcestartlinenumber="369">Consistency Across Time</strong>: Code generated today follows the same principles as code generated next year</li>
+<li sourcefile="spec.md" sourcestartlinenumber="370"><strong sourcefile="spec.md" sourcestartlinenumber="370">Consistency Across LLMs</strong>: Different AI models produce architecturally compatible code</li>
+<li sourcefile="spec.md" sourcestartlinenumber="371"><strong sourcefile="spec.md" sourcestartlinenumber="371">Architectural Integrity</strong>: Every feature reinforces rather than undermines the system design</li>
+<li sourcefile="spec.md" sourcestartlinenumber="372"><strong sourcefile="spec.md" sourcestartlinenumber="372">Quality Guarantees</strong>: Test-first, library-first, and simplicity principles ensure maintainable code</li>
+</ol>
+<h3 id="constitutional-evolution" sourcefile="spec.md" sourcestartlinenumber="374">Constitutional Evolution</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="376">While principles are immutable, their application can evolve:</p>
+<pre><code class="lang-text" sourcefile="spec.md" sourcestartlinenumber="378">Section 4.2: Amendment Process
+Modifications to this constitution require:
+- Explicit documentation of the rationale for change
+- Review and approval by project maintainers
+- Backwards compatibility assessment
+</code></pre>
+<p sourcefile="spec.md" sourcestartlinenumber="386">This allows the methodology to learn and improve while maintaining stability. The constitution shows its own evolution with dated amendments, demonstrating how principles can be refined based on real-world experience.</p>
+<h3 id="beyond-rules-a-development-philosophy" sourcefile="spec.md" sourcestartlinenumber="388">Beyond Rules: A Development Philosophy</h3>
+<p sourcefile="spec.md" sourcestartlinenumber="390">The constitution isn't just a rulebook—it's a philosophy that shapes how LLMs think about code generation:</p>
+<ul sourcefile="spec.md" sourcestartlinenumber="392">
+<li sourcefile="spec.md" sourcestartlinenumber="392"><strong sourcefile="spec.md" sourcestartlinenumber="392">Observability Over Opacity</strong>: Everything must be inspectable through CLI interfaces</li>
+<li sourcefile="spec.md" sourcestartlinenumber="393"><strong sourcefile="spec.md" sourcestartlinenumber="393">Simplicity Over Cleverness</strong>: Start simple, add complexity only when proven necessary</li>
+<li sourcefile="spec.md" sourcestartlinenumber="394"><strong sourcefile="spec.md" sourcestartlinenumber="394">Integration Over Isolation</strong>: Test in real environments, not artificial ones</li>
+<li sourcefile="spec.md" sourcestartlinenumber="395"><strong sourcefile="spec.md" sourcestartlinenumber="395">Modularity Over Monoliths</strong>: Every feature is a library with clear boundaries</li>
+</ul>
+<p sourcefile="spec.md" sourcestartlinenumber="397">By embedding these principles into the specification and planning process, SDD ensures that generated code isn't just functional—it's maintainable, testable, and architecturally sound. The constitution transforms AI from a code generator into an architectural partner that respects and reinforces system design principles.</p>
+<h2 id="the-transformation" sourcefile="spec.md" sourcestartlinenumber="399">The Transformation</h2>
+<p sourcefile="spec.md" sourcestartlinenumber="401">This isn't about replacing developers or automating creativity. It's about amplifying human capability by automating mechanical translation. It's about creating a tight feedback loop where specifications, research, and code evolve together, each iteration bringing deeper understanding and better alignment between intent and implementation.</p>
+<p sourcefile="spec.md" sourcestartlinenumber="403">Software development needs better tools for maintaining alignment between intent and implementation. SDD provides the methodology for achieving this alignment through executable specifications that generate code rather than merely guiding it.</p>
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
