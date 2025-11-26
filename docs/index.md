@@ -39,3 +39,5 @@ The SDD workflow begins with an idea that becomes a comprehensive PRD through it
 Explore the [complete specification](spec.md) to understand the full methodology, principles, and practical applications of SDD.
 
 
+
+
